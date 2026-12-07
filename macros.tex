@@ -18,9 +18,9 @@
 \DeclarePairedDelimiter{\rightbar@}{.}{|}
 \newcommand{\rightbar}[1]{\rightbar@*{#1}}
 
-\newcommand{\notimplies}{\centernot\implies}
-\newcommand{\notimpliedby}{\centernot\impliedby}
-\newcommand{\notiff}{\centernot\iff}
+\newcommand{\notimplies}{{\centernot\implies}}
+\newcommand{\notimpliedby}{{\centernot\impliedby}}
+\newcommand{\notiff}{{\centernot\iff}}
 
 \newcommand{\bigland}{\bigwedge}
 \newcommand{\biglor}{\bigvee}
@@ -41,7 +41,7 @@
 \renewcommand{\emptyset}{\varnothing}
 \newcommand{\compl}{^\complement}
 
-\newcommand{\nsubset}{\not\subset}
+\newcommand{\nsubset}{{\not\subset}}
 
 % Sets - Number Sets
 \newcommand{\NN}{\mathbb{N}}
@@ -189,8 +189,8 @@
  
 % Topology
 
-\newcommand{\oball}[3][]{B^{#1}_{#3}\pqty{#2}}
-\newcommand{\cball}[3][]{\closure{B}^{#1}_{#3}\pqty{#2}}
+\newcommand{\oball}[3][]{{B^{#1}_{#3}\pqty{#2}}}
+\newcommand{\cball}[3][]{{\closure{B}^{#1}_{#3}\pqty{#2}}}
 \newcommand{\closure}[1]{\overline{#1}}
 \newcommand{\interior}[1]{\mathring{#1}}
 
@@ -204,11 +204,11 @@
 \DeclareMathOperator*{\Lip}{Lip}
 
 % Analysis - Limits
-\newcommand{\notto}{\centernot\to}
+\newcommand{\notto}{{\centernot\to}}
 
 % Analysis - Big/Little O Notation
 
-\newcommand\littleO{
+\newcommand\littleO{{
     \underline{
         \mathchoice
             {{\scriptstyle\mathcal{O}}}
@@ -216,24 +216,24 @@
             {{\scriptscriptstyle\mathcal{O}}}
             {\scalebox{.6}{\(\scriptscriptstyle\mathcal{O}\)}}
     }
-}
+}}
 \newcommand{\bigO}{\mathcal{O}}
 \newcommand{\bigTheta}{\Theta}
 \newcommand{\bigOmega}{\Omega}
 \newcommand{\littleOmega}{\omega}
 
 % Analysis - Infinity
-\newcommand{\plusinfty}{+\infty}
-\newcommand{\minusinfty}{-\infty}
-\newcommand{\pminfty}{\pm\infty}
+\newcommand{\plusinfty}{{+\infty}}
+\newcommand{\minusinfty}{{-\infty}}
+\newcommand{\pminfty}{{\pm\infty}}
 
 % Analysis - Differentiability Classes
 \newcommand{\diffClassSymb}{\mathcal{D}}
 \newcommand{\contClassSymb}{\mathcal{C}}
-\newcommand{\diffClass}[1]{\diffClassSymb^{#1}}
-\newcommand{\contClass}[1]{\contClassSymb^{#1}}
-\newcommand{\smoothClass}{\contClassSymb^{\infty}}
-\newcommand{\analyticClass}{\contClassSymb^{\omega}}
+\newcommand{\diffClass}[1]{{\diffClassSymb^{#1}}}
+\newcommand{\contClass}[1]{{\contClassSymb^{#1}}}
+\newcommand{\smoothClass}{{\contClassSymb^{\infty}}}
+\newcommand{\analyticClass}{{\contClassSymb^{\omega}}}
 
 % Analysis - Differentiation
 \newcommand{\dvOp}{\mathcal{D}}
@@ -242,13 +242,13 @@
 \newcommand{\partition}{\mathcal{P}}
 \newcommand{\upperSum}{\mathcal{U}}
 \newcommand{\lowerSum}{\mathcal{L}}
-\newcommand{\upperI}{I^{\ast}}
-\newcommand{\lowerI}{I_{\ast}}
+\newcommand{\upperI}{{I^{\ast}}}
+\newcommand{\lowerI}{{I_{\ast}}}
 
-\newcommand{\upperInt}{\mathop{\mathpalette\tb@int{t}}\!\int}
-\newcommand{\lowerInt}{\mathop{\mathpalette\tb@int{b}}\!\int}
+\newcommand{\upperInt}{{\mathop{\mathpalette\tb@int{t}}\!\int}}
+\newcommand{\lowerInt}{{\mathop{\mathpalette\tb@int{b}}\!\int}}
 
-\newcommand\tb@int[2]{%
+\newcommand\tb@int[2]{{%
   \sbox\z@{\(\m@th#1\int\)}%
   \if#2t%
     \rlap{\hbox to\wd\z@{%
@@ -262,7 +262,7 @@
       \hfil
     }}
   \fi
-}
+}}
 
 % https://tex.stackexchange.com/a/211132
 
